@@ -5,7 +5,7 @@ description: Inspect and compare saved ENSEMBLE Backtests and runs using their a
 
 Use ENSEMBLE's saved Backtests and calculated metrics. Reading and comparison are free and never authorize new paid runs or new Backfill assumptions.
 
-1. Resolve the requested Backtest and runs with `list_backtests`, `get_backtest` and `get_run`. Record exact IDs and terminal status; a pending or failed run has no completed metrics to compare.
+1. Resolve the requested Backtest and runs with `list_backtests`, `get_backtest` and `get_run`. Record exact IDs and terminal status; a pending or failed run has no completed metrics to compare. `examples` in `list_backtests` are shared, read-only Backtests; say so when you use one, and do not describe it as the user's work.
 2. `get_run` answers with a digest: metrics against the benchmark, calendar-year returns, inputs, assumptions, limitations and `url`, the result's page to share with the user. Add `include=["latest"]` for ending weights. Fetch daily returns, rebalances or trades by name only for a chart or series analysis, paged with `limit` and `offset` from `next_offset`. A `start_date` / `end_date` window narrows the view without restarting the portfolio on that date.
 3. Use `compare_runs` to compare two to eight runs from History over their common period. Apply the [comparison rules](references/comparison.md) before ranking runs.
 4. Check each run's `lineage.backfills` (what that run spliced) and `list_backfills` (today's rules) to distinguish observed prices from synthetic pre-launch proxy history.
