@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "ensemble",
   "displayName": "ENSEMBLE",
-  "version": "2.1.7",
+  "version": "2.1.8",
   "description": "Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest in plain English.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [

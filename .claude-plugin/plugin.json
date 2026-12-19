@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "ensemble",
   "displayName": "ENSEMBLE",
-  "version": "2.1.7",
+  "version": "2.1.8",
   "description": "Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest in plain English.",
   "author": {
     "name": "NSMBL.IO",
