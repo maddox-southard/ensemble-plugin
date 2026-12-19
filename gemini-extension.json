@@ -1,0 +1,12 @@
+{
+  "name": "ensemble",
+  "version": "2.1.6",
+  "description": "Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest in plain English.",
+  "mcpServers": {
+    "ensemble": {
+      "type": "http",
+      "url": "https://api.ensemble.markets/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

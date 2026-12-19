@@ -1,0 +1,24 @@
+{
+  "name": "ensemble",
+  "displayName": "ENSEMBLE",
+  "version": "2.1.6",
+  "description": "Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest in plain English.",
+  "author": {
+    "name": "NSMBL.IO"
+  },
+  "publisher": "NSMBL.IO",
+  "homepage": "https://www.ensemble.markets",
+  "repository": "https://github.com/maddox-southard/ensemble-plugin",
+  "license": "MIT",
+  "keywords": [
+    "investing",
+    "etf",
+    "screener",
+    "backtesting",
+    "market-data",
+    "economic-data",
+    "sec-filings"
+  ],
+  "logo": "assets/logo.png",
+  "category": "finance"
+}

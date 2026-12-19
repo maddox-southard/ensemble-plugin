@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "ensemble",
+  "displayName": "ENSEMBLE",
+  "version": "2.1.6",
+  "description": "Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest in plain English.",
+  "author": {
+    "name": "NSMBL.IO",
+    "url": "https://www.ensemble.markets"
+  },
+  "homepage": "https://www.ensemble.markets",
+  "repository": "https://github.com/maddox-southard/ensemble-plugin",
+  "license": "MIT",
+  "keywords": [
+    "investing",
+    "etf",
+    "screener",
+    "backtesting",
+    "market-data",
+    "economic-data",
+    "sec-filings"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.ensemble.markets/mcp",
+  "supportUrl": "https://www.ensemble.markets/support",
+  "privacyPolicyUrl": "https://www.ensemble.markets/privacy",
+  "termsOfServiceUrl": "https://www.ensemble.markets/terms"
+}

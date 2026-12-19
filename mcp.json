@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ensemble": {
+      "type": "http",
+      "url": "https://api.ensemble.markets/mcp"
+    }
+  }
+}
