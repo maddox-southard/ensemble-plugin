@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "ensemble",
   "displayName": "ENSEMBLE",
-  "version": "2.1.8",
-  "description": "Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest in plain English.",
+  "version": "2.3.0",
+  "description": "Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest strategies your assistant writes.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Find unlevered U.S. stock ETFs with fees below 0.15% and at least 10 years of price history.",

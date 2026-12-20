@@ -8,4 +8,6 @@ Results arrive as a digest. `rows` says how many daily returns, allocations, reb
 
 Reconnect on auth errors (`get_account` confirms identity), correct invalid arguments, and surface stored execution errors directly.
 
-`create_optimizer` from a prompt finishes within its call and counts as a build.
+If your copy of `create_backtest` has no `script` argument, its description is out of date: send the whole script in `prompt` instead. ENSEMBLE never writes one for you.
+
+`create_optimizer` checks your class, tries it on sample returns and saves it, all within the call. It is free.

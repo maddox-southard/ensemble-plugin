@@ -4,7 +4,7 @@ Discover live schemas and taxonomies rather than memorizing fixed lists.
 
 ## Screener search semantics
 
-`query` interprets plain English into validated criteria; `q` runs literal text search; `criteria` accepts JSON expressions with `all`, `any`, `not`, `eq`, `in`, `gt`, `gte`, `lt`, `lte` and `text`. Fee filters use decimal ratios (0.99% is `0.0099`). Launch date is `first_trading_date`, never filing or discovery date.
+`criteria` is the exact screen: it accepts JSON expressions with `all`, `any`, `not`, `eq`, `in`, `gt`, `gte`, `lt`, `lte` and `text`. `query` reads a short phrase by fixed keyword rules and reports what it left out; `q` runs literal text search. Fee filters use decimal ratios (0.99% is `0.0099`). Launch date is `first_trading_date`, never filing or discovery date.
 
 Exclusions require a known classification by default (`unknown_exclusions="include"` includes unresolved records; disclose when used). Check passage context so risk disclosures or comparators are not mistaken for actual fund holdings.
 

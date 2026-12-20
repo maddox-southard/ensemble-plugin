@@ -1,12 +1,12 @@
 # ENSEMBLE
 
-Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest in plain English.
+Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest strategies your assistant writes.
 
-[ENSEMBLE](https://www.ensemble.markets) is investment research software. This plugin connects your assistant to your ENSEMBLE account, so you can ask for research in plain English and keep every Backtest.
+[ENSEMBLE](https://www.ensemble.markets) is investment research software. This plugin connects your assistant to your ENSEMBLE account, so you can ask it for research and keep every Backtest.
 
 - **Screener:** find stocks, ETFs, mutual funds and crypto by exposure, structure, tax treatment and price history, with filing citations.
 - **Data:** query official U.S. release calendars, economic series, SEC filings and futures positioning.
-- **Backtests:** describe a strategy. ENSEMBLE writes the code, runs it and returns the chart and metrics. Change a setting and rerun it, compare runs, or refresh through newer data.
+- **Backtests:** describe a strategy. Your assistant writes the code, and ENSEMBLE runs it, saves it and returns the chart and metrics. Change a setting and rerun it, compare runs, or refresh through newer data.
 
 ## Install
 
@@ -69,11 +69,12 @@ https://api.ensemble.markets/mcp
 
 The plugin has no scripts, hooks or programs, and it installs nothing else. It contains:
 
-- One remote MCP server, `https://api.ensemble.markets/mcp`. Your assistant sends it the requests it makes on your behalf, such as a screen, a data question or a strategy description. ENSEMBLE returns the results. You sign in through your browser, so the plugin holds no key or password.
+- One remote MCP server, `https://api.ensemble.markets/mcp`. Your assistant sends it the requests it makes on your behalf, such as a screen, a data question or the code of a strategy. ENSEMBLE returns the results. You sign in through your browser, so the plugin holds no key or password.
 - Skills, which are written instructions that tell the assistant how to use ENSEMBLE. They are listed below.
 
 - **inspect-compare-research:** Inspect and compare saved ENSEMBLE Backtests and runs using their actual inputs, coverage dates, Backfills and common-period metrics.
-- **run-backtests:** Create ENSEMBLE Backtests from plain English, change Settings and rerun, Refresh through newer data, and save reusable Optimizers and Backfills within account limits.
+- **research-data:** Discover active ENSEMBLE Data sources, check three-state agent routing and source health, query macro, fiscal, SEC, catalyst, CFTC positioning and optional Massive BYOK series with point-in-time as_of cutoffs, and preserve citations and coverage limits.
+- **run-backtests:** Write a strategy as Python and run it as an ENSEMBLE Backtest, change Settings and rerun, Refresh through newer data, and save reusable Optimizers and Backfills within account limits.
 - **screen-assets:** Use the ENSEMBLE Screener and Data sources to search stocks, ETFs, mutual funds and crypto, inspect filings and exposures, and query official economic calendars, macro series and SEC filings.
 
 When you ask it to, your assistant can create and rerun Backtests in your ENSEMBLE account, and create, change and delete Optimizers and Backfills. It cannot delete a Backtest or its results, reach a brokerage account, place a trade or buy a subscription. The [privacy policy](https://www.ensemble.markets/privacy) explains what ENSEMBLE keeps.
