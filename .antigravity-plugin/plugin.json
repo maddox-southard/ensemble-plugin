@@ -2,9 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "ensemble",
   "displayName": "ENSEMBLE",
-  "version": "2.3.6",
+  "version": "2.3.8",
   "description": "Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest strategies your assistant writes.",
-  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Find unlevered U.S. stock ETFs with fees below 0.15% and at least 10 years of price history.",
     "Compare the 2-year and 10-year U.S. Treasury yields over the past year. Cite the data source.",

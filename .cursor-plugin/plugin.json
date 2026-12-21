@@ -1,7 +1,7 @@
 {
   "name": "ensemble",
   "displayName": "ENSEMBLE",
-  "version": "2.3.6",
+  "version": "2.3.8",
   "description": "Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest strategies your assistant writes.",
   "author": {
     "name": "NSMBL.IO"
@@ -19,6 +19,5 @@
     "economic-data",
     "sec-filings"
   ],
-  "logo": "assets/logo.png",
   "category": "finance"
 }
