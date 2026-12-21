@@ -77,7 +77,9 @@ The plugin has no scripts, hooks or programs, and it installs nothing else. It c
 - **run-backtests:** Write a strategy as Python and run it as an ENSEMBLE Backtest, change Settings and rerun, Refresh through newer data, and save reusable Optimizers and Backfills within account limits.
 - **screen-assets:** Use the ENSEMBLE Screener and Data sources to search stocks, ETFs, mutual funds and crypto, inspect filings and exposures, and query official economic calendars, macro series and SEC filings.
 
-When you ask it to, your assistant can create and rerun Backtests in your ENSEMBLE account, and create, change and delete Optimizers and Backfills. It cannot delete a Backtest or its results, reach a brokerage account, place a trade or buy a subscription. The [privacy policy](https://www.ensemble.markets/privacy) explains what ENSEMBLE keeps.
+Your assistant can read your ENSEMBLE profile, plan usage and saved research. When you ask, it can create, rerun and refresh Backtests, relabel results, and create, change and delete Optimizers and Backfills. A new Backtest replaces earlier failed attempts with the same name. With your approval, your assistant can send product feedback to ENSEMBLE and check the status of your reports.
+
+The plugin cannot delete a completed Backtest or its results, reach a brokerage account, place a trade or buy a subscription. The [privacy policy](https://www.ensemble.markets/privacy) explains what ENSEMBLE keeps.
 
 ## Limits
 

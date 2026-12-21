@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "ensemble",
   "displayName": "ENSEMBLE",
-  "version": "2.3.0",
+  "version": "2.3.2",
   "description": "Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest strategies your assistant writes.",
   "author": {
     "name": "NSMBL.IO",
@@ -20,7 +20,7 @@
     "economic-data",
     "sec-filings"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.ensemble.markets/mcp",
   "supportUrl": "https://www.ensemble.markets/support",
   "privacyPolicyUrl": "https://www.ensemble.markets/privacy",
