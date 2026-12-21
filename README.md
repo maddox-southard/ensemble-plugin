@@ -74,12 +74,14 @@ The plugin has no scripts, hooks or programs, and it installs nothing else. It c
 
 - **inspect-compare-research:** Inspect and compare saved ENSEMBLE Backtests and runs using their actual inputs, coverage dates, Backfills and common-period metrics.
 - **research-data:** Discover active ENSEMBLE Data sources, check three-state agent routing and source health, query macro, fiscal, SEC, catalyst, CFTC positioning and optional Massive BYOK series with point-in-time as_of cutoffs, and preserve citations and coverage limits.
-- **run-backtests:** Write a strategy as Python and run it as an ENSEMBLE Backtest, change Settings and rerun, Refresh through newer data, and save reusable Optimizers and Backfills within account limits.
+- **run-backtests:** Write a strategy as Python and run it as an ENSEMBLE Backtest, change Settings and rerun, Refresh through newer data, delete a saved Backtest on request, and save reusable Optimizers and Backfills within account limits.
 - **screen-assets:** Use the ENSEMBLE Screener and Data sources to search stocks, ETFs, mutual funds and crypto, inspect filings and exposures, and query official economic calendars, macro series and SEC filings.
 
 Your assistant can read your ENSEMBLE profile, plan usage and saved research. When you ask, it can create, rerun and refresh Backtests, relabel results, and create, change and delete Optimizers and Backfills. A new Backtest replaces earlier failed attempts with the same name. With your approval, your assistant can send product feedback to ENSEMBLE and check the status of your reports.
 
-The plugin cannot delete a completed Backtest or its results, reach a brokerage account, place a trade or buy a subscription. The [privacy policy](https://www.ensemble.markets/privacy) explains what ENSEMBLE keeps.
+When you ask, `delete_backtest` removes a saved Backtest, its code and all its results from your account. Individual runs stay with the Backtest until you delete it. You cannot undo deletion or recover a used strategy slot. ENSEMBLE purges the stored Backtest after 30 days.
+
+The plugin cannot reach a brokerage account, place a trade or buy a subscription. The [privacy policy](https://www.ensemble.markets/privacy) explains what ENSEMBLE keeps.
 
 ## Limits
 

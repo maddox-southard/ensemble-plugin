@@ -25,6 +25,10 @@ Calendar periods sum flows, average annualized rates and daily volumes, and use 
 
 ### SEC filings, ownership, flows and positioning (included)
 
+Use symbols to filter SEC filings and series. Sources without issuer filters cannot match those requests. For sec-ftd and sec-ownership, verify the identity of any suggested share class. A global rank limit applies across groups. Read each group separately for its own leaders.
+
+SEC statement reads default to the unit with the latest eligible period, preferring USD on a tie. Use unit to select a reported currency. Check annual gaps against the filings. Searches for gross margin, EBITDA and total debt may return components. Read the notice before combining them.
+
 - **SEC EDGAR (`sec`)**: `search_data({ source: "sec", symbol: "AAPL", kind: "document", types: ["10-K"], query: "China" })` or reported financials like `sec:AAPL:Revenues`. Also supports `CORRESP`, `UPLOAD`, `SC 13D` and `SC 13D/A`.
   When SEC search reports a partial text search, use read_data with the filing id and query to search the full document.
 - **SEC Fails-to-Deliver (`sec-ftd`)**: `sec-ftd:SPY`, `sec-ftd:AAPL` (half-month settlement balances; reused symbols can refer to different securities over time).
@@ -50,7 +54,7 @@ Calendar periods sum flows, average annualized rates and daily volumes, and use 
 - `as_of` accepts `YYYY-MM-DD` (Eastern calendar day through `23:59:59.999999`) or an ISO timestamp with explicit offset (for example `2026-12-08T09:15:00-05:00`).
 - SEC EDGAR enforces verified acceptance timestamps; delayed staff letters use their dissemination date at Eastern day end. Derived fourth-quarter financials carry the later filing date.
 - ClinicalTrials.gov excludes records whose latest posted update date is after `as_of`. openFDA uses action/report date at Eastern day end. USAspending excludes undated modifications and applies the 90-day Defense reporting lag.
-- `fed-board` and `federalregister` use the end of the Eastern publication day. The Federal Register covers a rolling 14-day window. `govinfo` also excludes packages modified after the cutoff or missing a modification date.
+- `fed-board` and `federalregister` use the end of the Eastern publication day. `govinfo` also excludes packages modified after the cutoff or missing a modification date.
 - FRED uses ALFRED vintage history when `as_of` is supplied.
 - Any source lacking vintage history returns `as_of_unsupported` for that ID in `issues`. Do not fabricate historical observations or substitute revised data.
 
@@ -65,3 +69,5 @@ Calendar periods sum flows, average annualized rates and daily volumes, and use 
 
 - Each source supports `enabled` (default broad discovery), `explicit` (direct query by ID or `source` only) and `disabled` (`source_paused`).
 - Never ask for, accept, echo or store a provider API key in chat. Direct users to the Data tab in the ENSEMBLE web app to save keys, acknowledge provider terms or adjust routing.
+
+Agency symbol searches use names and known aliases. Check each sponsor or recipient because names can overlap and subsidiaries may be missing. Use symbols for the contractor and query for the program. Search FDA approvals by drug and check the label for indications. Completed trials with results require both conditions. For either condition, say completed or with results. Fed releases announce minutes and economic projections. Follow the announcement citation for the full publication. Retained Federal Register issues may have gaps.
