@@ -8,56 +8,9 @@ Screen stocks, ETFs, mutual funds and crypto, query market data, and backtest st
 - **Data:** query official U.S. release calendars, economic series, SEC filings and futures positioning.
 - **Backtests:** describe a strategy. Your assistant writes the code, and ENSEMBLE runs it, saves it and returns the chart and metrics. Change a setting and rerun it, compare runs, or refresh through newer data.
 
-## Install
+## Account access
 
-You sign in to ENSEMBLE in your browser the first time you use it. Try ENSEMBLE free for 7 days. No card required. Then choose Plus at $33/month or Pro at $99/month. No overage charges.
-
-### Claude Code
-
-```sh
-claude plugin marketplace add maddox-southard/ensemble-plugin
-claude plugin install ensemble@ensemble
-```
-
-Then run `/mcp` inside Claude Code, choose ENSEMBLE and sign in.
-
-### Claude on the web, desktop and mobile
-
-Open [ENSEMBLE in the Claude directory](https://claude.ai/directory/connectors/ensemble) and choose **Connect to Claude**.
-
-### ChatGPT
-
-Open [ENSEMBLE in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6acd668e7f148191a61b97d3d4f7a2d8) and choose **Install plugin**.
-
-### Cursor
-
-Open [the connection page](https://www.ensemble.markets/mcp), select Cursor and choose **Add to Cursor**. That adds the connection. To install the skills too, clone this repository into Cursor's local plugin folder and reload the window:
-
-```sh
-git clone https://github.com/maddox-southard/ensemble-plugin ~/.cursor/plugins/local/ensemble
-```
-
-### Gemini CLI
-
-```sh
-gemini extensions install https://github.com/maddox-southard/ensemble-plugin
-```
-
-Then run `/mcp auth ensemble` inside Gemini CLI to sign in.
-
-### Antigravity
-
-```sh
-agy plugin install https://github.com/maddox-southard/ensemble-plugin
-```
-
-### Other clients
-
-Add this address as a remote MCP server (Streamable HTTP, OAuth sign-in):
-
-```text
-https://api.ensemble.markets/mcp
-```
+Start a 7-day free trial with unlimited research on Plus at $33/month or Pro at $99/month. Cancel anytime before renewal. No overage charges.
 
 ## Try asking
 
@@ -67,13 +20,13 @@ https://api.ensemble.markets/mcp
 
 ## What the plugin contains
 
-The plugin has no scripts, hooks or programs, and it installs nothing else. It contains:
+The plugin contains one remote connection and four research skills.
 
 - One remote MCP server, `https://api.ensemble.markets/mcp`. Your assistant sends it the requests it makes on your behalf, such as a screen, a data question or the code of a strategy. ENSEMBLE returns the results. You sign in through your browser, so the plugin holds no key or password.
 - Skills, which are written instructions that tell the assistant how to use ENSEMBLE. They are listed below.
 
 - **inspect-compare-research:** Inspect and compare saved ENSEMBLE Backtests and runs using their actual inputs, coverage dates, Backfills and common-period metrics.
-- **research-data:** Discover active ENSEMBLE Data sources, check three-state agent routing and source health, query macro, fiscal, SEC, catalyst, CFTC positioning and optional Massive BYOK series with point-in-time as_of cutoffs, and preserve citations and coverage limits.
+- **research-data:** Discover active ENSEMBLE Data sources, check three-state agent routing and source health, query macro, SEC filings and holders, stock events, CFTC positioning and connected data with point-in-time as_of cutoffs, and preserve citations and coverage limits.
 - **run-backtests:** Write a strategy as Python and run it as an ENSEMBLE Backtest, change Settings and rerun, Refresh through newer data, delete a saved Backtest on request, and save reusable Optimizers and Backfills within account limits.
 - **screen-assets:** Use the ENSEMBLE Screener and Data sources to search stocks, ETFs, mutual funds and crypto, inspect filings and exposures, and query official economic calendars, macro series and SEC filings.
 
@@ -89,7 +42,7 @@ Data coverage varies. Backtests are hypothetical, exclude unmodeled costs and do
 
 ## Help
 
-- [Documentation](https://www.ensemble.markets/mcp)
+- [Documentation](https://www.ensemble.markets/learn/clients)
 - [Support](https://www.ensemble.markets/support) or support@ensemble.markets
 - [Privacy policy](https://www.ensemble.markets/privacy)
 - [Terms of service](https://www.ensemble.markets/terms)
